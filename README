@@ -1,0 +1,57 @@
+# Appointment Booking System
+
+## Description
+
+The Appointment Booking System is a Java desktop application developed as part of my Object-Oriented Software Development coursework.
+
+The application allows users to create an account, log in and manage appointments through a Java Swing graphical user interface. Appointment and user information is stored in a MySQL relational database and accessed from Java using JDBC.
+
+This project was developed to demonstrate object-oriented programming, database integration, CRUD operations and GUI development using Java.
+
+## Features
+
+- User account creation
+- User login
+- Create and book appointments
+- View existing appointments
+- Update/reschedule appointments
+- Cancel appointments
+- Update user account information
+- Delete user accounts
+- Java Swing graphical user interface
+- MySQL database integration
+
+## Technologies Used
+
+- Java
+- Java Swing
+- JDBC
+- MySQL
+- MySQL Workbench
+- IntelliJ IDEA
+
+## Database
+
+The application uses a MySQL relational database containing three main tables:
+
+- UserTable - stores user account information
+- ServiceTable - stores the available appointment services
+- AppointmentTable - stores appointment information
+
+The `AppointmentTable` is connected to the user and service tables using foreign keys.
+
+This creates relationships between users, services and their booked appointments.
+
+## Application Structure
+
+The project separates different areas of functionality into Java classes responsible for operations such as:
+
+- Creating user accounts
+- Creating appointments
+- Retrieving appointments
+- Updating appointments
+- Updating account information
+- Deleting appointments
+- Deleting user accounts
+
+SQL queries are executed using JDBC and prepared statements to communicate with the MySQL database.
